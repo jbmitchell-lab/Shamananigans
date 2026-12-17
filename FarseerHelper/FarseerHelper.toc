@@ -1,0 +1,11 @@
+## Interface: 120107
+## Title: FarseerHelper
+## Notes: Compound Farseer Elemental Shaman alerts for Midnight Season 2
+## Author: jbmitchell-lab
+## Version: 0.2.1
+## SavedVariablesPerCharacter: FarseerHelperDB
+
+Spells.lua
+Rules.lua
+UI.lua
+Core.lua
